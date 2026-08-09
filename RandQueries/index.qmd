@@ -1,0 +1,19 @@
+---
+title: "RandQueries"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+---
+
+Notes, derivations, experiments, and questions worth keeping.
+
+A quick math check:
+
+$$
+\mathbb{E}[X] = \int_{-\infty}^{\infty} x f_X(x)\,dx.
+$$

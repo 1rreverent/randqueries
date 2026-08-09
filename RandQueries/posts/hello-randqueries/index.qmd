@@ -1,0 +1,18 @@
+---
+title: "Hello, RandQueries"
+date: 2026-08-08
+categories: [meta, math]
+---
+
+This is the first post on **RandQueries**.
+
+Inline LaTeX works like this: $e^{i\pi}+1=0$.
+
+Display equations work too:
+
+$$
+\operatorname{Var}(X)
+= \mathbb{E}[X^2] - \mathbb{E}[X]^2.
+$$
+
+Replace this post with your first real query.
